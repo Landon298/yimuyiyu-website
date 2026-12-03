@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>支持我们 - 一木一育</title>
+  <meta name="description" content="加入一木一育，成为传统技艺传承的一份子">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="一木一育" class="logo-icon">
+        <div>
+          <div class="logo-text">一木一育</div>
+          <div class="logo-tagline">传承 · 匠心 · 陪伴</div>
+        </div>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="index.html">首页</a>
+        <a href="intro.html">项目介绍</a>
+        <a href="action.html">公益行动</a>
+        <a href="course.html">课程体系</a>
+        <a href="resource.html">资源中心</a>
+        <a href="result.html">成果与透明</a>
+        <a href="support.html" class="active">支持我们</a>
+      </nav>
+      <div class="menu-toggle" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Breadcrumb -->
+  <div class="breadcrumb">
+    <div class="container">
+      <ul class="breadcrumb-list">
+        <li><a href="index.html">首页</a></li>
+        <li>支持我们</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <h1>支持我们</h1>
+      <p>成为传承的一份子，让更多人感受手作的温度</p>
+    </div>
+  </section>
+
+  <!-- Support Ways -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>支持方式</h2>
+        <p class="section-desc">无论您以何种方式参与，都是对我们的最大鼓励</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card">
+          <img src="images/38.jpg" alt="捐赠支持" class="card-image">
+          <div class="card-content">
+            <h3>捐赠支持</h3>
+            <p>
+              您的捐款将直接用于购买教学材料、工具设备、
+              支付匠人导师费用等。每一位学生的成长都离不开您的慷慨。
+            </p>
+            <ul style="color: var(--text-light); margin-top: 1rem; font-size: 0.9rem;">
+              <li style="margin-bottom: 0.5rem;">100元 = 资助1个孩子完成1个课程</li>
+              <li style="margin-bottom: 0.5rem;">500元 = 支持1所学校1学期的课程</li>
+              <li>1000元 = 资助1个孩子全年的学习</li>
+            </ul>
+          </div>
+          <div class="card-footer">
+            <span style="color: var(--secondary-color); font-weight: 500;">点击了解捐赠方式</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="images/25.jpg" alt="志愿服务" class="card-image">
+          <div class="card-content">
+            <h3>志愿服务</h3>
+            <p>
+              如果您有一技之长或热爱教育事业，欢迎加入我们的志愿者团队。
+              无论您身在何处，都可以贡献自己的力量。
+            </p>
+            <ul style="color: var(--text-light); margin-top: 1rem; font-size: 0.9rem;">
+              <li style="margin-bottom: 0.5rem;">教学志愿者：参与课程教学</li>
+              <li style="margin-bottom: 0.5rem;">拍摄志愿者：记录工坊故事</li>
+              <li>远程志愿者：在线辅导、资源整理</li>
+            </ul>
+          </div>
+          <div class="card-footer">
+            <span style="color: var(--secondary-color); font-weight: 500;">成为志愿者</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="images/6.jpg" alt="资源共享" class="card-image">
+          <div class="card-content">
+            <h3>资源共享</h3>
+            <p>
+              如果您有闲置的木工工具、材料或场地，
+              或者能够提供其他资源支持，我们都真诚期待您的联络。
+            </p>
+            <ul style="color: var(--text-light); margin-top: 1rem; font-size: 0.9rem;">
+              <li style="margin-bottom: 0.5rem;">工具捐赠：闲置但可用的木工工具</li>
+              <li style="margin-bottom: 0.5rem;">材料支持：木材、砂纸、涂料等</li>
+              <li>场地合作：可作为教学点的空间</li>
+            </ul>
+          </div>
+          <div class="card-footer">
+            <span style="color: var(--secondary-color); font-weight: 500;">联系我们</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section class="section bg-light">
+    <div class="container">
+      <div class="about-content">
+        <div class="about-text" style="max-width: 600px;">
+          <h2>联系我们</h2>
+          <h3>期待您的来信</h3>
+          <p>
+            如果您有任何问题、合作意向或建议，请填写以下表单，
+            我们会尽快与您联系。
+          </p>
+          <form style="margin-top: 2rem;">
+            <div class="form-group">
+              <label class="form-label">您的姓名</label>
+              <input type="text" class="form-input" placeholder="请输入您的姓名">
+            </div>
+            <div class="form-group">
+              <label class="form-label">联系方式</label>
+              <input type="email" class="form-input" placeholder="邮箱或电话">
+            </div>
+            <div class="form-group">
+              <label class="form-label">合作意向</label>
+              <select class="form-input">
+                <option value="">请选择</option>
+                <option value="donate">捐赠支持</option>
+                <option value="volunteer">志愿服务</option>
+                <option value="resource">资源共享</option>
+                <option value="cooperation">其他合作</option>
+                <option value="other">其他咨询</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">留言内容</label>
+              <textarea class="form-textarea" placeholder="请输入您的留言..."></textarea>
+            </div>
+            <button type="submit" class="btn" style="width: 100%;">提交</button>
+          </form>
+          <div style="margin-top: 1.5rem; padding: 1rem; background: var(--light-color); border-radius: 8px; text-align: center;">
+            <p style="color: var(--text-light); margin-bottom: 0.5rem;">
+              <strong>提示：</strong>您也可以直接发送邮件至
+            </p>
+            <a href="mailto:3489946737@qq.com" style="color: var(--secondary-color); font-weight: 500;">
+              3489946737@qq.com
+            </a>
+          </div>
+        </div>
+        <div class="about-image">
+          <img src="images/11.jpg" alt="联系">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>常见问题</h2>
+        <p class="section-desc">关于支持一木一育的一些常见问题</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            <h4>捐赠的款项如何使用？</h4>
+            <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </div>
+          <div class="faq-answer">
+            <p>
+              所有捐赠将用于项目的直接支出，包括：购买教学材料（木料、砂纸、油漆等）、
+              工具设备、支付匠人导师课酬、组织活动等。我们每季度发布财务报告，
+              确保透明公开。
+            </p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            <h4>志愿者需要具备木工技能吗？</h4>
+            <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </div>
+          <div class="faq-answer">
+            <p>
+              不一定。我们欢迎各种背景的志愿者。如果您有木工技能，可以参与教学；
+              如果没有，也可以参与拍摄记录、活动协助、资源整理等工作。
+              热情和耐心比技能更重要。
+            </p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            <h4>可以指定捐赠用途吗？</h4>
+            <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </div>
+          <div class="faq-answer">
+            <p>
+              可以。您可以选择支持特定学校、特定课程或特定项目。
+              如有指定用途，请在捐赠时留言说明，我们会尊重您的意愿。
+            </p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            <h4>可以获得捐赠收据吗？</h4>
+            <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </div>
+          <div class="faq-answer">
+            <p>
+              可以。所有捐赠均可获得正式捐赠收据，可用于税前扣除。
+              请在捐赠后联系我们，提供您的联系方式和地址，我们将为您寄送收据。
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-content">
+        <h2>一起传承，让匠心永续</h2>
+        <p>每一份支持都是对传统技艺的保护，对孩子们的关爱。</p>
+        <a href="index.html" class="btn">返回首页</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <h3>一木一育</h3>
+          <p>
+            一木一育公益项目致力于传承传统木工技艺，
+            为教育资源匮乏地区的学生带去手作之美与工匠精神。
+          </p>
+        </div>
+        <div class="footer-links">
+          <h4>快速链接</h4>
+          <ul>
+            <li><a href="intro.html">项目介绍</a></li>
+            <li><a href="action.html">公益行动</a></li>
+            <li><a href="course.html">课程体系</a></li>
+            <li><a href="resource.html">资源中心</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>了解我们</h4>
+          <ul>
+            <li><a href="result.html">成果与透明</a></li>
+            <li><a href="support.html">支持我们</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>联系我们</h4>
+          <p>邮箱：3489946737@qq.com</p>
+          <p>地址：河南省驻马店市驿城区开源大道76号</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear"></span> 一木一育公益项目. 保留所有权利.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const nav = document.getElementById('nav');
+      nav.classList.toggle('active');
+    }
+    
+    function toggleFaq(element) {
+      const faqItem = element.parentElement;
+      faqItem.classList.toggle('active');
+    }
+    
+    // Back to Top Button
+    const backToTopBtn = document.getElementById('backToTop');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 300) {
+        backToTopBtn.classList.add('visible');
+      } else {
+        backToTopBtn.classList.remove('visible');
+      }
+    });
+    backToTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+    
+    // Dynamic Year
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+  </script>
+
+  <!-- Back to Top Button -->
+  <div class="back-to-top" id="backToTop">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </div>
+
+<style>
+.faq-list {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.faq-item {
+  background: var(--bg-color);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  overflow: hidden;
+}
+
+.faq-question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.25rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.faq-question:hover {
+  background: var(--bg-light);
+}
+
+.faq-question h4 {
+  margin: 0;
+  color: var(--text-color);
+}
+
+.faq-icon {
+  transition: transform 0.3s;
+  color: var(--secondary-color);
+}
+
+.faq-item.active .faq-icon {
+  transform: rotate(180deg);
+}
+
+.faq-answer {
+  padding: 0 1.25rem;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s, padding 0.3s;
+}
+
+.faq-item.active .faq-answer {
+  max-height: 200px;
+  padding: 1rem 1.25rem 1.25rem;
+}
+
+.faq-answer p {
+  color: var(--text-light);
+  margin: 0;
+  line-height: 1.6;
+}
+
+<style>
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+.inland-security-footer {
+  position: fixed;
+  z-index: 10;
+  bottom: 0;
+  right: 0;
+  width: fit-content;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.tooltip-container {
+  position: relative;
+}
+
+.trigger-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  background-color: transparent;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.minimax-link {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-weight: 300;
+  color: #adadad;
+  text-decoration: none;
+}
+
+.minimax-link:visited {
+  color: #adadad;
+}
+
+.minimax-link:hover {
+  color: #666666;
+}
+
+.tooltip-content {
+  position: absolute;
+  bottom: 100%;
+  right: 0;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  padding-bottom: 16px; /* 8px 内容间距 + 8px 用于鼠标移动的透明区域 */
+  font-size: 12px;
+  line-height: 17px;
+  background-color: #fafafa;
+  border-radius: 12px;
+  white-space: nowrap;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  color: #171717;
+}
+
+/* 创建透明的连接区域，让鼠标可以平滑移动到 tooltip */
+.tooltip-content::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  right: 0;
+  height: 16px;
+}
+
+.tooltip-container:hover .tooltip-content {
+  display: flex;
+}
+
+.info-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.beian-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #171717;
+}
+
+.beian-icon {
+  width: 14px;
+  height: 14px;
+  margin-right: 2px;
+}
+
+.underline-text {
+  color: #171717;
+  text-decoration: underline;
+}
+
+.underline-text:hover {
+  color: #000000;
+}
+
+/* 深色模式支持 */
+@media (prefers-color-scheme: dark) {
+  .trigger-content {
+    background-color: transparent;
+  }
+
+  .minimax-link,
+  .minimax-link:visited {
+    color: #666666;
+  }
+
+  .minimax-link:hover {
+    color: #adadad;
+  }
+
+  .tooltip-content {
+    background-color: #262626;
+    color: #ededed;
+  }
+
+  .beian-link,
+  .underline-text {
+    color: #ededed;
+  }
+
+  .underline-text:hover {
+    color: #ffffff;
+  }
+}
+
+</style>
+<div class="inland-security-footer">
+  <div class="tooltip-container">
+    <div class="trigger-content">
+      <a href="https://www.minimaxi.com/" target="_blank" rel="noreferrer" class="minimax-link">
+        <span>© 2026 MiniMax</span>
+      </a>
+    </div>
+    <div class="tooltip-content">
+      <section class="info-section">
+        <span>上海稀宇科技有限公司</span>
+      </section>
+
+      <section class="info-section">
+        <a class="beian-link" href="https://www.beian.gov.cn/portal/registerSystemInfo?recordcode=31010402010179" target="_blank" rel="noreferrer">
+          <img alt="hailuo-beian-icon" src="https://cdn.hailuoai.com/hailuo-video-web/public_assets/223037d3-79fd-4db0-a456-749f38a6a14b.png" class="beian-icon">
+          <span class="underline-text">沪公网安备31010402010179号</span>
+        </a>
+        <a href="https://beian.miit.gov.cn/" target="_blank" rel="noreferrer" class="underline-text">
+          沪ICP备2023003282号-38
+        </a>
+      </section>
+
+      <section class="info-section">
+        <span>模型名称：MiniMax</span>
+        <span>备案号：Shanghai-MiniMax-202505230046</span>
+      </section>
+
+      <section class="info-section">
+        <a href="https://agent.minimaxi.com/doc/zh/terms-of-service.html" target="_blank" rel="noreferrer" class="underline-text">
+          用户协议
+        </a>
+        <a href="https://agent.minimaxi.com/doc/zh/privacy-policy.html" target="_blank" rel="noreferrer" class="underline-text">
+          隐私政策
+        </a>
+      </section>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

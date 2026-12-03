@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>资源中心 - 一木一育</title>
+  <meta name="description" content="一木一育木工课程教案下载、技艺视频库">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="一木一育" class="logo-icon">
+        <div>
+          <div class="logo-text">一木一育</div>
+          <div class="logo-tagline">传承 · 匠心 · 陪伴</div>
+        </div>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="index.html">首页</a>
+        <a href="intro.html">项目介绍</a>
+        <a href="action.html">公益行动</a>
+        <a href="course.html">课程体系</a>
+        <a href="resource.html" class="active">资源中心</a>
+        <a href="result.html">成果与透明</a>
+        <a href="support.html">支持我们</a>
+      </nav>
+      <div class="menu-toggle" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Breadcrumb -->
+  <div class="breadcrumb">
+    <div class="container">
+      <ul class="breadcrumb-list">
+        <li><a href="index.html">首页</a></li>
+        <li>资源中心</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <h1>资源中心</h1>
+      <p>教案下载、技艺视频 — 开放共享，让更多人受益</p>
+    </div>
+  </section>
+
+  <!-- Resource Categories -->
+  <section class="section">
+    <div class="container">
+      <div class="grid grid-2" style="justify-content: center;">
+        <div class="card">
+          <img src="images/4.jpg" alt="教案下载" class="card-image">
+          <div class="card-content">
+            <h3>教案下载</h3>
+            <p>
+              我们将课程设计、教学方案、操作指南整理成文档，
+              供教育工作者和志愿者参考使用。
+            </p>
+            <div class="card-footer">
+              <span style="color: var(--text-light); font-size: 0.85rem;">包含：教学大纲、教案模板、安全须知</span>
+            </div>
+          </div>
+          <div class="card-content">
+            <a href="documents/教案资源包.zip" class="btn" style="width: 100%; text-align: center;" download>
+              <svg style="vertical-align: middle; margin-right: 0.5rem;" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              下载教案包
+            </a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="images/40.jpg" alt="技艺视频库" class="card-image">
+          <div class="card-content">
+            <h3>技艺视频库</h3>
+            <p>
+              收录老匠人的技艺展示视频，从工具认知到成品制作，
+              全方位展示木工技艺的精髓。
+            </p>
+            <div class="card-footer">
+              <span style="color: var(--text-light); font-size: 0.85rem;">包含：工具使用、技法演示、作品赏析</span>
+            </div>
+          </div>
+          <div class="card-content">
+            <a href="#videos" class="btn" style="width: 100%; text-align: center;">
+              <svg style="vertical-align: middle; margin-right: 0.5rem;" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="5 3 19 12 5 21 5 3"/>
+              </svg>
+              观看视频
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Video -->
+  <section class="section video-section" id="videos">
+    <div class="container">
+      <div class="section-header">
+        <h2>精选视频</h2>
+        <p class="section-desc">跟随老匠人，学习传统木工技艺</p>
+      </div>
+      <div class="video-grid">
+        <div class="video-card">
+          <div class="video-wrapper">
+            <video controls poster="images/40.jpg">
+              <source src="videos/studio_intro.mp4" type="video/mp4">
+              您的浏览器不支持视频播放
+            </video>
+          </div>
+          <div class="video-info">
+            <h3>木块搭建入门</h3>
+            <p>认识基本木块形状，学习榫卯拼接基础</p>
+          </div>
+        </div>
+        <div class="video-card">
+          <div class="video-wrapper">
+            <video controls poster="images/4.jpg">
+              <source src="videos/wooden_ruler_making.mp4" type="video/mp4">
+              您的浏览器不支持视频播放
+            </video>
+          </div>
+          <div class="video-info">
+            <h3>木质玩具制作</h3>
+            <p>创意木工手工，打造属于自己的玩具</p>
+          </div>
+        </div>
+      </div>
+      <div style="text-align: center; margin-top: 2rem;">
+        <a href="#" class="btn">还有更多</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Download List -->
+  <section class="section bg-light">
+    <div class="container">
+      <div class="section-header">
+        <h2>文档资源</h2>
+        <p class="section-desc">可供下载的教学文档与资料</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="card">
+          <div class="card-content">
+            <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+              <div style="width: 50px; height: 50px; background: var(--secondary-color); border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                  <polyline points="14 2 14 8 20 8"/>
+                  <line x1="16" y1="13" x2="8" y2="13"/>
+                  <line x1="16" y1="17" x2="8" y2="17"/>
+                </svg>
+              </div>
+              <div>
+                <h4 style="margin-bottom: 0.25rem;">木工安全手册</h4>
+                <span style="color: var(--text-light); font-size: 0.85rem;">PDF | 2.3MB</span>
+              </div>
+            </div>
+            <p style="color: var(--text-light); font-size: 0.9rem;">
+              包含工具使用安全规范、场地安全要求、应急处理流程等。
+            </p>
+          </div>
+          <div class="card-footer">
+            <a href="documents/木工安全手册.pdf" class="card-link" download>下载</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-content">
+            <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+              <div style="width: 50px; height: 50px; background: var(--secondary-color); border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                  <polyline points="14 2 14 8 20 8"/>
+                  <line x1="16" y1="13" x2="8" y2="13"/>
+                  <line x1="16" y1="17" x2="8" y2="17"/>
+                </svg>
+              </div>
+              <div>
+                <h4 style="margin-bottom: 0.25rem;">入门课程教案</h4>
+                <span style="color: var(--text-light); font-size: 0.85rem;">PDF | 3.7KB</span>
+              </div>
+            </div>
+            <p style="color: var(--text-light); font-size: 0.9rem;">
+              入门阶段8课时的详细教案，包含教学目标、步骤、注意事项。
+            </p>
+          </div>
+          <div class="card-footer">
+            <a href="documents/入门课程教案.pdf" class="card-link" download>下载</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-content">
+            <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+              <div style="width: 50px; height: 50px; background: var(--secondary-color); border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                  <polyline points="14 2 14 8 20 8"/>
+                  <line x1="16" y1="13" x2="8" y2="13"/>
+                  <line x1="16" y1="17" x2="8" y2="17"/>
+                </svg>
+              </div>
+              <div>
+                <h4 style="margin-bottom: 0.25rem;">工具图鉴</h4>
+                <span style="color: var(--text-light); font-size: 0.85rem;">PDF | 5.1KB</span>
+              </div>
+            </div>
+            <p style="color: var(--text-light); font-size: 0.9rem;">
+              常用木工工具的详细介绍，包括名称、功能、使用方法和保养技巧。
+            </p>
+          </div>
+          <div class="card-footer">
+            <a href="documents/工具图鉴.pdf" class="card-link" download>下载</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-content">
+            <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+              <div style="width: 50px; height: 50px; background: var(--secondary-color); border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                  <polyline points="14 2 14 8 20 8"/>
+                  <line x1="16" y1="13" x2="8" y2="13"/>
+                  <line x1="16" y1="17" x2="8" y2="17"/>
+                </svg>
+              </div>
+              <div>
+                <h4 style="margin-bottom: 0.25rem;">学生作品记录表</h4>
+                <span style="color: var(--text-light); font-size: 0.85rem;">Word | 3.3KB</span>
+              </div>
+            </div>
+            <p style="color: var(--text-light); font-size: 0.9rem;">
+              用于记录学生的学习进度和作品完成情况，便于跟踪评估。
+            </p>
+          </div>
+          <div class="card-footer">
+            <a href="documents/学生作品记录表.docx" class="card-link" download>下载</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Share Notice -->
+  <section class="section">
+    <div class="container">
+      <div class="about-content">
+        <div class="about-text">
+          <h2>开放共享</h2>
+          <h3>免费使用，助力更多人</h3>
+          <p>
+            一木一育的所有教学资源均为免费开放。我们相信，
+            好的教育资源应该被更多人分享和使用。
+          </p>
+          <p>
+            无论您是学校老师、公益组织成员还是独立教育工作者，
+            只要您认同我们的理念，都可以自由使用这些资源。
+          </p>
+          <p style="color: var(--secondary-color);">
+            <strong>唯一的要求：</strong>请注明来源，让我们有机会帮助更多人。
+          </p>
+        </div>
+        <div class="about-image">
+          <img src="images/13.jpg" alt="资源共享">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <h3>一木一育</h3>
+          <p>
+            一木一育公益项目致力于传承传统木工技艺，
+            为教育资源匮乏地区的学生带去手作之美与工匠精神。
+          </p>
+        </div>
+        <div class="footer-links">
+          <h4>快速链接</h4>
+          <ul>
+            <li><a href="intro.html">项目介绍</a></li>
+            <li><a href="action.html">公益行动</a></li>
+            <li><a href="course.html">课程体系</a></li>
+            <li><a href="resource.html">资源中心</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>了解我们</h4>
+          <ul>
+            <li><a href="result.html">成果与透明</a></li>
+            <li><a href="support.html">支持我们</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>联系我们</h4>
+          <p>邮箱：3489946737@qq.com</p>
+          <p>地址：河南省驻马店市驿城区开源大道76号</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear"></span> 一木一育公益项目. 保留所有权利.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const nav = document.getElementById('nav');
+      nav.classList.toggle('active');
+    }
+    
+    // Back to Top Button
+    const backToTopBtn = document.getElementById('backToTop');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 300) {
+        backToTopBtn.classList.add('visible');
+      } else {
+        backToTopBtn.classList.remove('visible');
+      }
+    });
+    backToTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+    
+    // Dynamic Year
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+  </script>
+
+  <!-- Back to Top Button -->
+  <div class="back-to-top" id="backToTop">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </div>
+
+<style>
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+.inland-security-footer {
+  position: fixed;
+  z-index: 10;
+  bottom: 0;
+  right: 0;
+  width: fit-content;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.tooltip-container {
+  position: relative;
+}
+
+.trigger-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  background-color: transparent;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.minimax-link {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-weight: 300;
+  color: #adadad;
+  text-decoration: none;
+}
+
+.minimax-link:visited {
+  color: #adadad;
+}
+
+.minimax-link:hover {
+  color: #666666;
+}
+
+.tooltip-content {
+  position: absolute;
+  bottom: 100%;
+  right: 0;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  padding-bottom: 16px; /* 8px 内容间距 + 8px 用于鼠标移动的透明区域 */
+  font-size: 12px;
+  line-height: 17px;
+  background-color: #fafafa;
+  border-radius: 12px;
+  white-space: nowrap;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  color: #171717;
+}
+
+/* 创建透明的连接区域，让鼠标可以平滑移动到 tooltip */
+.tooltip-content::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  right: 0;
+  height: 16px;
+}
+
+.tooltip-container:hover .tooltip-content {
+  display: flex;
+}
+
+.info-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.beian-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #171717;
+}
+
+.beian-icon {
+  width: 14px;
+  height: 14px;
+  margin-right: 2px;
+}
+
+.underline-text {
+  color: #171717;
+  text-decoration: underline;
+}
+
+.underline-text:hover {
+  color: #000000;
+}
+
+/* 深色模式支持 */
+@media (prefers-color-scheme: dark) {
+  .trigger-content {
+    background-color: transparent;
+  }
+
+  .minimax-link,
+  .minimax-link:visited {
+    color: #666666;
+  }
+
+  .minimax-link:hover {
+    color: #adadad;
+  }
+
+  .tooltip-content {
+    background-color: #262626;
+    color: #ededed;
+  }
+
+  .beian-link,
+  .underline-text {
+    color: #ededed;
+  }
+
+  .underline-text:hover {
+    color: #ffffff;
+  }
+}
+
+</style>
+<div class="inland-security-footer">
+  <div class="tooltip-container">
+    <div class="trigger-content">
+      <a href="https://www.minimaxi.com/" target="_blank" rel="noreferrer" class="minimax-link">
+        <span>© 2026 MiniMax</span>
+      </a>
+    </div>
+    <div class="tooltip-content">
+      <section class="info-section">
+        <span>上海稀宇科技有限公司</span>
+      </section>
+
+      <section class="info-section">
+        <a class="beian-link" href="https://www.beian.gov.cn/portal/registerSystemInfo?recordcode=31010402010179" target="_blank" rel="noreferrer">
+          <img alt="hailuo-beian-icon" src="https://cdn.hailuoai.com/hailuo-video-web/public_assets/223037d3-79fd-4db0-a456-749f38a6a14b.png" class="beian-icon">
+          <span class="underline-text">沪公网安备31010402010179号</span>
+        </a>
+        <a href="https://beian.miit.gov.cn/" target="_blank" rel="noreferrer" class="underline-text">
+          沪ICP备2023003282号-38
+        </a>
+      </section>
+
+      <section class="info-section">
+        <span>模型名称：MiniMax</span>
+        <span>备案号：Shanghai-MiniMax-202505230046</span>
+      </section>
+
+      <section class="info-section">
+        <a href="https://agent.minimaxi.com/doc/zh/terms-of-service.html" target="_blank" rel="noreferrer" class="underline-text">
+          用户协议
+        </a>
+        <a href="https://agent.minimaxi.com/doc/zh/privacy-policy.html" target="_blank" rel="noreferrer" class="underline-text">
+          隐私政策
+        </a>
+      </section>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
